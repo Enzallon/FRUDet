@@ -1,0 +1,6 @@
+# Install a compatible PyTorch, torchvision and Detectron2 build separately.
+numpy>=1.21,<2
+fvcore>=0.1.5
+opencv-python-headless>=4.5,<4.12
+Pillow>=8
+PyYAML>=5.4
